@@ -1,0 +1,14 @@
+{
+  "name": "runet-aeo",
+  "description": "AEO-скиллы для Рунета",
+  "owner": { "name": "Sasha Zhegal", "url": "https://github.com/sashazhe28" },
+  "plugins": [
+    {
+      "name": "runet-aeo",
+      "source": "./",
+      "description": "Аудит видимости бренда в нейроответах: Алиса AI, GigaChat, ChatGPT, Perplexity, DeepSeek.",
+      "license": "MIT",
+      "homepage": "https://github.com/sashazhe28/geo_runet"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "runet-aeo",
+  "version": "1.0.0",
+  "description": "Аудит видимости бренда в нейроответах для русскоязычного рынка: Алиса AI, GigaChat, ChatGPT, Perplexity, DeepSeek.",
+  "author": { "name": "Sasha Zhegal", "url": "https://github.com/sashazhe28" },
+  "homepage": "https://github.com/sashazhe28/geo_runet",
+  "license": "MIT"
+}
