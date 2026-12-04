@@ -42,9 +42,8 @@
 
 ## Автор
 
-Саша Жегал — настройка ИИ-инструментов, автоматизаций и агентов под бизнес. Telegram: [@sashazhegal](https://t.me/sashazhegal)
+Саша Жегалова — настройка ИИ-инструментов, автоматизаций и агентов под бизнес. Telegram: [@sashazhegal](https://t.me/sashazhegal)
 
-Методика адаптирована из [OpenAEO](https://github.com/wespreadjam/openaeo) (MIT).
 
 ## Лицензия
 
